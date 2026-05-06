@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TaskFlow Lab</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">TaskFlow Lab</p>
+        <h1>Small app. Real Docker decisions.</h1>
+        <p>
+          This starter app is intentionally ordinary: a frontend, an API, and soon a database,
+          cache, worker, and production edge. The course will make it container-ready one layer at a time.
+        </p>
+      </header>
+
+      <section class="panel" aria-labelledby="task-heading">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">API-backed task list</p>
+            <h2 id="task-heading">Tasks</h2>
+          </div>
+          <span id="api-status" class="status">Checking API</span>
+        </div>
+
+        <form id="task-form" class="task-form">
+          <label for="task-title">New task</label>
+          <div>
+            <input id="task-title" name="title" type="text" placeholder="Add a task to test the API" />
+            <button type="submit">Add</button>
+          </div>
+        </form>
+
+        <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      </section>
+    </main>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
